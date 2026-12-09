@@ -172,6 +172,7 @@
 - [leetcode-patterns](https://github.com/seanprashad/leetcode-patterns)
 
 - [Coding-Interview-Patterns](https://github.com/dipjul/Grokking-the-Coding-Interview-Patterns-for-Coding-Questions)
+- [Grokking-Coding-Interview-Patterns-Guide](https://github.com/design-gurus/grokking-coding-interview)
 
 
 You can add more in this list . Lets help the community !
